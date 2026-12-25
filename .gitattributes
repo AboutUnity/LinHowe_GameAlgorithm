@@ -64,3 +64,30 @@
 *.gz filter=lfs diff=lfs merge=lfs -text
 *.rar filter=lfs diff=lfs merge=lfs -text
 *.tar filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/Character Pack/samuzai_animation_ok.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/Zombie/Animations/Zombie@attack.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/Zombie/Animations/Zombie@fallingback.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/Zombie/Animations/Zombie@idle.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/Zombie/Animations/Zombie@walk.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/Zombie/ModelFBX/Zombie.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@die.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@flyLeft.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@flyRight.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@flyStraight.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@hopBack.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@hopForward.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@hopLeft.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@hopRight.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@landing.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@peck.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@preen.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@ruffle.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@sing.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@watch01.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@watch02.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/animations/bird@worried.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/models/blueJay.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/models/cardinal.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/models/crow.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/models/littleBird.FBX" filter=lfs diff=lfs merge=lfs -text
+"/Assets/Models/living birds/models/robin.FBX" filter=lfs diff=lfs merge=lfs -text
